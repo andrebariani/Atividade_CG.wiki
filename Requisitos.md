@@ -1,9 +1,24 @@
 Nesta secção vamos apresentar como os requisitos do trabalho foram cumpridos
 ### Visualização de pelo menos dois objetos diferentes
 A cena apresentada possui 3 objetos distintos, um carro (DeLorean), um golfinho e uma palmeira.
-### Alguma iteração do usuário (teclado ou mouse), movendo pelo menos um dos objetos
+### Iteração do usuário movendo pelo menos um dos objetos
 O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição da câmera, respectivamente. (falta colocar a interação do usuário que realmente muda o golfinho de lugar)
 ### Construção das matrizes na CPU para envio a GPU
 ### Matriz de Transformação do modelo (uma diferente para cada modelo)
+Cada modelo possui uma matriz de transformação específica, que pode ser visto entre as linhas 71 a 84, mostrado pelo código:
+<var dolphin_matrix = new THREE.Matrix4().makeTranslation(0.5, 0.1, 0.32);
+        dolphin_matrix.multiply(new THREE.Matrix4().makeScale(0.01, 0.01, 0.01));
+        dolphin_matrix.multiply(new THREE.Matrix4().makeRotationY(Math.PI/2));
+        dolphin.applyMatrix(dolphin_matrix);
+        scene.add(dolphin);
+        
+        var delorean_matrix = new THREE.Matrix4().makeTranslation(0, -6.95, 0);       
+        delorean.applyMatrix(delorean_matrix);
+        scene.add(delorean);
+
+        var palmTree_matrix = new THREE.Matrix4().makeTranslation(0, 0, -1.2);
+        palmTree_matrix.multiply(new THREE.Matrix4().makeScale(0.01, 0.01, 0.01));
+        palmTree.applyMatrix(palmTree_matrix);
+        scene.add(palmTree);>
 ### Matriz de Visualização (uma para toda a a cena)
 ### Duas posições distintas de câmeras
