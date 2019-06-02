@@ -1,1 +1,1 @@
-`dljfhsujdbninlksdvnslheheehheheh`
+Este trabalho tem como seu objetivo aplicar os conhecimentos propostos nas aulas para realizar uma cena simples com a temática de [Vaporwave](https://pt.wikipedia.org/wiki/Vaporwave)
