@@ -6,7 +6,7 @@ O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para muda
 ### Construção das matrizes na CPU para envio a GPU
 ### Matriz de Transformação do modelo (uma diferente para cada modelo)
 Cada modelo possui uma matriz de transformação específica, que pode ser visto entre as linhas 71 a 84, mostrado pelo código:
-<       var dolphin_matrix = new THREE.Matrix4().makeTranslation(0.5, 0.1, 0.32);
+<        var dolphin_matrix = new THREE.Matrix4().makeTranslation(0.5, 0.1, 0.32);
         dolphin_matrix.multiply(new THREE.Matrix4().makeScale(0.01, 0.01, 0.01));
         dolphin_matrix.multiply(new THREE.Matrix4().makeRotationY(Math.PI/2));
         dolphin.applyMatrix(dolphin_matrix);
