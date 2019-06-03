@@ -33,5 +33,5 @@ Cada objeto possui uma matriz de transformação específica. O seguinte código
 Temos que ver isso .-.
 
 ### Duas posições distintas de câmeras
-Temos no projeto um total de 3 câmeras. O usuário pode trocar entre as câmeras com as teclas 1, 2 e 3. As câmeras 1 e 2 são duas câmeras de projeção em perspectiva e ficam em posições diferentes, sempre espelhadas em relação a um ângulo. A câmera 3 é uma câmera de projeção ortogonal que também fica em uma posição diferente e também sempre fica espelhada em relação a um ângulo.
+Temos no projeto um total de 5 câmeras. O usuário pode trocar entre as câmeras com as teclas 1, 2, 3, 4 e 5. As câmeras 1, 2, 3 e 4 são câmeras de projeção em perspectiva e ficam em posições diferentes, sempre espelhadas uma em relação a outra. A câmera 5 é uma câmera de projeção ortogonal que também sempre fica espelhada em relação a um ângulo.
 O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição da câmera, respectivamente.
