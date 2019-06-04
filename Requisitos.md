@@ -2,7 +2,7 @@ Nesta secção vamos apresentar como os requisitos do trabalho foram cumpridos
 ### Visualização de pelo menos dois objetos diferentes
 A cena apresentada possui 4 objetos distintos, um carro (DeLorean), um golfinho, uma palmeira e uma lanterna com temática japonesa.
 ### Iteração do usuário movendo pelo menos um dos objetos
-O usuário pode apertar as teclas 'a' ou 's' para subir ou descer a lanterna na cena e as teclas 'z' ou 'x' para rotacionar a lanterna em volta da cena.
+O usuário pode apertar as teclas 'a' ou 's' para subir ou descer a lanterna na cena e as teclas 'z' ou 'x' para rotacionar a lanterna em volta do carro.
 ### Construção das matrizes na CPU para envio a GPU
 Todas as matrizes dos objetos são criadas e manipuladas antes de serem adicionadas na cena. A cena por sua vez, possui a sua matriz manipulada antes de ser exibida também. A cena é processada no browser ao ser enviada para a função animate, que realiza todas as animações e renderizações das cenas no browser.
 ### Matriz de Transformação do modelo (uma diferente para cada modelo)
