@@ -6,8 +6,18 @@ O usuário pode apertar as teclas 'a' ou 's' para subir ou descer a lanterna na 
 ### Construção das matrizes na CPU para envio a GPU
 Todas as matrizes dos objetos são criadas e manipuladas antes de serem adicionadas na cena. A cena por sua vez, possui a sua matriz manipulada antes de ser exibida também. A cena é processada no browser ao ser enviada para a função animate, que realiza todas as animações e renderizações das cenas no browser.
 ### Matriz de Transformação do modelo (uma diferente para cada modelo)
-Cada objeto possui uma matriz de transformação específica. O seguinte código mostra a criação e aplicação das matrizes de cada objeto e foi retirado do arquivo [index.html](https://github.com/andrebariani/Atividade_CG/blob/master/index.html) das linhas 108 à 127:
+Cada objeto possui uma matriz de transformação específica. O seguinte código mostra a criação e aplicação das matrizes de cada objeto e foi retirado do arquivo [index.html](https://github.com/andrebariani/Atividade_CG/blob/master/index.html):
         
+        cameras[0].applyMatrix(new THREE.Matrix4().makeTranslation(-5, 1, 0));
+        cameras[1].applyMatrix(new THREE.Matrix4().makeTranslation(0, 1, 5));
+        cameras[2].applyMatrix(new THREE.Matrix4().makeTranslation(0, 1, -5));
+        cameras[3].applyMatrix(new THREE.Matrix4().makeTranslation(5, 1, 0));
+        cameras[4].applyMatrix(new THREE.Matrix4().makeTranslation(20, 2.5, 0));
+
+        lamp.scene.applyMatrix(
+            new THREE.Matrix4().makeTranslation(1.25, 1.25, -1.25)
+        );
+
         dolphin.applyMatrix(
             new THREE.Matrix4().makeTranslation(0.5, 0.1, 0.32)
                 .multiply(new THREE.Matrix4().makeScale(0.01, 0.01, 0.01))
