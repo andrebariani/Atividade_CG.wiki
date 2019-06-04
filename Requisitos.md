@@ -44,5 +44,5 @@ Cada objeto possui uma matriz de transformação específica. O seguinte código
 ### Matriz de Visualização (uma para toda a a cena)
 A matriz de visualização possui uma matriz própria e é manipulada antes de ser processada. O seguinte código mostra a criação e aplicação da matriz de visualização e foi retirado do arquivo [index.html](https://github.com/andrebariani/Atividade_CG/blob/master/index.html) das linhas x à y:
 ### Duas posições distintas de câmeras
-Temos no projeto um total de 5 câmeras. O usuário pode trocar entre as câmeras com as teclas 1, 2, 3, 4 e 5. As câmeras 1, 2, 3 e 4 são câmeras de projeção em perspectiva e ficam em posições diferentes, sempre espelhadas uma em relação a outra. A câmera 5 é uma câmera de projeção ortogonal que também sempre fica espelhada em relação a um ângulo.
-O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição da câmera, respectivamente.
+Temos no projeto um total de 5 câmeras. O usuário pode trocar entre as câmeras com as teclas 1, 2, 3, 4 e 5. As câmeras 1, 2, 3 e 4 são câmeras de projeção em perspectiva e ficam em posições diferentes. A câmera 5 é uma câmera de projeção ortogonal.
+O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição da câmera.
