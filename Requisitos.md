@@ -14,9 +14,13 @@ Cada objeto possui uma matriz de transformação específica. O seguinte código
         cameras[3].applyMatrix(new THREE.Matrix4().makeTranslation(5, 1, 0));
         cameras[4].applyMatrix(new THREE.Matrix4().makeTranslation(20, 2.5, 0));
 
+        ...
+
         lamp.scene.applyMatrix(
             new THREE.Matrix4().makeTranslation(1.25, 1.25, -1.25)
         );
+
+        ...
 
         dolphin.applyMatrix(
             new THREE.Matrix4().makeTranslation(0.5, 0.1, 0.32)
@@ -24,20 +28,18 @@ Cada objeto possui uma matriz de transformação específica. O seguinte código
                 .multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2))
         );
 
-        scene.add(dolphin);
+        ...
 
         delorean.applyMatrix(
             new THREE.Matrix4().makeTranslation(0, -1.28, -0.08)
         );
 
-        scene.add(delorean);
+        ...
 
         palmTree.applyMatrix(
             new THREE.Matrix4().makeTranslation(0, 0, -1.2)
                 .multiply(new THREE.Matrix4().makeScale(0.01, 0.01, 0.01))
         );
-
-        scene.add(palmTree);
 
 ### Matriz de Visualização (uma para toda a a cena)
 A matriz de visualização possui uma matriz própria e é manipulada antes de ser processada. O seguinte código mostra a criação e aplicação da matriz de visualização e foi retirado do arquivo [index.html](https://github.com/andrebariani/Atividade_CG/blob/master/index.html) das linhas x à y:
