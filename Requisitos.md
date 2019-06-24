@@ -1,4 +1,4 @@
-Nesta secção vamos apresentar como os requisitos do trabalho foram cumpridos
+Nesta seção vamos apresentar como os requisitos do trabalho foram cumpridos
 ## Visualização de pelo menos dois objetos diferentes
 A cena apresentada possui 4 objetos distintos, um carro (DeLorean), um golfinho, uma palmeira e uma lanterna com temática japonesa.
 ## Iteração do usuário movendo pelo menos um dos objetos
