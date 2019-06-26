@@ -43,10 +43,11 @@ Cada objeto possui uma matriz de transformação específica. O seguinte código
 
 ## Matriz de Visualização (uma para toda a a cena)
 O objeto `scene` possui uma matriz que define uma base final à qual as matrizes de todos os outros objetos são convertidas. O código abaixo aplica uma matriz de visualização para a cena inteira:
-        `scene.applyMatrix(
+```
+        scene.applyMatrix(
             new THREE.Matrix4()
-        );`
-
+        );
+```
 ## Duas posições distintas de câmeras
 Temos no projeto um total de 5 câmeras. O usuário pode trocar entre as câmeras com as teclas 1, 2, 3, 4 e 5. As câmeras 1, 2, 3 e 4 são câmeras de projeção em perspectiva e ficam em posições diferentes. A câmera 5 é uma câmera de projeção ortogonal.
 O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição de qualquer uma das câmeras disponíveis.
