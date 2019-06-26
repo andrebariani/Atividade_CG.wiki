@@ -53,7 +53,22 @@ Temos no projeto um total de 5 câmeras. O usuário pode trocar entre as câmera
 O usuário pode clicar o botão direito ou esquerdo e arrastar o mouse para mudar o ângulo e a posição de qualquer uma das câmeras disponíveis.
 
 ## Implementação de uma curva
-Foi implementado uma curva de 
+Foi implementado uma curva de Bézier como um objeto. A curva contém um ponto de início, um ponto final e dois pontos de controle definidos pelos pontos: (-5, 0, 0), (5, 0, 0), (-2, 5, 0) e (6, 5, 0) respectivamente. A criação da curva de Bézier está no arquivo [curve.js](https://github.com/andrebariani/Atividade_CG/blob/master/js/scenes/curve.js) e é descrita como:
+``` 
+var scene = new THREE.Scene();
+var curve = new THREE.CubicBezierCurve3(
+    new THREE.Vector3(-5, 0, 0),
+    new THREE.Vector3(-2, 5, 0),
+    new THREE.Vector3(6, 5, 0),
+    new THREE.Vector3(5, 0, 0)
+);
+var points = curve.getPoints(50);
+var geometry = new THREE.BufferGeometry().setFromPoints(points);
+var curveObject = new THREE.Line(geometry);
+scene.add(curveObject);
+
+export { scene };
+``` 
 ## Shader com iluminação e tonalização phong
 Foi criado um vertex shader e um fragment shader com iluminação e tonalização phong, os códigos se encontram no arquivo [index.html](https://github.com/andrebariani/Atividade_CG/blob/master/index.html). O vertex shader é descrito como:
 ``` 
@@ -69,7 +84,7 @@ Foi criado um vertex shader e um fragment shader com iluminação e tonalizaçã
 ``` 
 O fragment shader é descrito como:
 ``` 
-precision mediump float;
+        precision mediump float;
         varying vec3 normalInterp;  // Surface normal
         varying vec3 vertPos;       // Vertex position
         uniform int mode;   // Rendering mode
