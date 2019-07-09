@@ -1,4 +1,4 @@
-Nesta seção vamos apresentar como os requisitos do trabalho foram cumpridos
+Nesta seção vamos apresentar como os requisitos do trabalho foram cumpridos.
 ## Dois objetos carregados de arquivos
 O projeto possui no total 6 objetos carregados a partir de arquivos, que são: as pedras, o carro, a palmeira, a lanterna, a pista onde o carro está e o golfinho. Todos eles podem ser encontrados na pasta [models](https://github.com/andrebariani/Atividade_CG/tree/master/models) e os objetos são carregados dos arquivos .js da pasta  podem ser encontrados na pasta [scenes](https://github.com/andrebariani/Atividade_CG/tree/master/js/scenes), que então são adicionados na cena através de uma exportação.
 
