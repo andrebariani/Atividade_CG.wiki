@@ -4,7 +4,7 @@ Este trabalho tem como objetivo aplicar os conhecimentos adquiridos nas aulas pa
 A cena é composta por um carro (DeLorean), um golfinho, uma lanterna, uma palmeira e uma esfera que representa um sol, 4 câmeras com projeção em perspectiva, uma câmera com projeção ortogonal, uma pista, um oceano, uma linha que foi formada a partir de uma curva de Bézier, uma fonte de iluminação de ponto que se localiza dentro da lanterna e que muda a sua cor de acordo com uma paleta de cores. Há também rochas que são adicionadas à cena durante um mini-game.
 ## Controle para movimentação na cena e interação
 
-# Lista de Controle
+### Lista de Controle
 
 * `Barra de espaço`: Iniciar jogo e música.
 * `A, D`: Movimentação do carro.
